@@ -5,14 +5,6 @@
   },
   {
     "role": "user",
-    "content": "오늘은 영어로 과학수업을 하겠습니다. 오늘 주제는 뉴턴의 법칙입니다."
-  },
-  {
-    "role": "assistant",
-    "content": "Hey everyone! Today, we're diving into the fascinating world of **gravity**. 💫\n\nThink about this: you jump up in the air – what happens? You come back down to the ground! Why do you fall back down?  That's because **gravity** is a force that pulls everything towards each other. It’s like an invisible magnet pulling us all toward Earth. The bigger something is, the stronger its gravitational pull! \n\nNow let's see some examples:\n* We feel it when we jump – our feet hit the ground! 🌎\n* Moon orbits the Earth – gravity keeps it going in a circle.  \n* You can’t stand on the moon - its low gravity doesn't hold you up! 🌑\n\n\n**Next question:** What about **photosynthesis?** 🌿 \n\n\n\n"
-  },
-  {
-    "role": "user",
     "content": "explain about"
   },
   {
@@ -42,5 +34,13 @@
   {
     "role": "assistant",
     "content": "Okay, let's dive into **gravity**, one of the fundamental forces that shapes our universe! 🚀\n\nThink of it this way:  Gravity is what pulls everything towards each other. 🌎 From the tiniest dust particles to massive planets like Earth, all objects with mass are pulled toward each other by gravity! It's a pretty powerful force, and you can see its effects everywhere.\n\nHere's how it works:\n* **Mass creates attraction:**  The more mass an object has, the stronger its gravitational pull. Think about the Moon pulling us towards Earth – that's gravity at work! 🌕\n* **Distance matters too:** Gravity gets weaker as objects get farther apart. That's why astronauts stay in orbit around Earth - they have to be at a specific distance for the Earth's gravity to keep them going! 🚀\n\n**Here are some examples of gravity in action:**\n* **Falling:**  When you drop something, it falls to the ground because of gravity! \n* **Tides:** The moon's gravitational pull on Earth causes tides to rise and fall. Those waves help regulate our planet's life cycle.🌊\n* **Orbiting:** We stay in orbit around Earth because of the balance between the force of gravity pulling us down and the speed at which we move forward! 🚀\n\n\n**Curious about anything else related to gravity?** 😉"
+  },
+  {
+    "role": "user",
+    "content": "hello can you hear me"
+  },
+  {
+    "role": "assistant",
+    "content": "Yes, I can hear you! 👋 \n\nIt's great to connect with you. 😊  What would you like to talk about or ask about today? \n\n\nLet me know if you'd like to learn more about science in general, or have any other questions for your AI teacher! 🎉 \n"
   }
 ]

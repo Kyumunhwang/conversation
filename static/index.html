@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI English Conversation Agent</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header & Mode Selection -->
+        <header class="glass-panel">
+            <h1>AI Voice Agent</h1>
+            <div class="mode-toggle">
+                <button id="mode-science" class="active">🔬 Science Class</button>
+                <button id="mode-leigh">👩‍🏫 Ms. Leigh King</button>
+            </div>
+        </header>
+
+        <!-- Lesson Plan Input (Only for Science Mode) -->
+        <section id="lesson-plan-section" class="glass-panel">
+            <h2>Lesson Plan / Topic</h2>
+            <textarea id="lesson-plan" placeholder="Paste your lesson plan or topic here..."></textarea>
+        </section>
+
+        <!-- Chat History -->
+        <main id="chat-container" class="glass-panel">
+            <div id="chat-log">
+                <!-- Chat bubbles will appear here -->
+                <div class="message system">
+                    <div class="bubble">Welcome! Hold the Push-to-Talk button below to start speaking.</div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Push To Talk Controls -->
+        <footer class="controls">
+            <button id="ptt-btn" class="ptt-btn">
+                <div class="mic-icon">🎙️</div>
+                <span>Hold to Speak</span>
+            </button>
+            <div id="status-text" class="status-text">Ready</div>
+        </footer>
+    </div>
+    
+    <!-- Audio player for AI responses -->
+    <audio id="ai-audio" style="display: none;"></audio>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
