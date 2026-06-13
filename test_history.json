@@ -1,0 +1,22 @@
+[
+  {
+    "role": "system",
+    "content": "You are a teacher."
+  },
+  {
+    "role": "user",
+    "content": "Hello 2"
+  },
+  {
+    "role": "assistant",
+    "content": "Hi 2"
+  },
+  {
+    "role": "user",
+    "content": "Hello 3"
+  },
+  {
+    "role": "assistant",
+    "content": "Hi 3"
+  }
+]

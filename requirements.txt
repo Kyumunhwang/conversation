@@ -1,0 +1,8 @@
+sounddevice
+onnxruntime
+requests
+edge-tts
+numpy
+pytest
+SpeechRecognition
+soundfile
